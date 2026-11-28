@@ -4,4 +4,6 @@ The theorem applies in every dimension 2n, n ≥ 1, to compact convex K with non
 
 Toric symmetry implies JK = K. The Lagrangian bidisk also satisfies this condition. The theorem supplies a sufficient symmetry condition for global linear minimality. It gives no classification of all linear minimizers. The nonlinear first-variation problem for the bidisk and the global nonlinear optimization problem of the follow-up lie outside the theorem.
 
-Green’s characterization covers the planar inequality. The higher-dimensional literature comparison is bounded. The exact replay checks finite examples. The analytical proof establishes the general result. Internally reviewed, not peer reviewed. No proof-assistant formalization is included.
+Green’s characterization covers the planar inequality. The higher-dimensional literature comparison is bounded. The exact replay checks finite examples. The analytical proof establishes the general result. Internally reviewed, not peer reviewed.
+
+For a base measure positive on open sets, the integrated Jensen gap is strictly positive if a centered body supplies a positive-radius norm lower bound and the noise has positive first norm moment. The source states the integrability, continuity and pointwise Jensen hypotheses explicitly. The symplectic polar decomposition, Gaussian covariance identity, verification of these hypotheses for the support function and equality characterization are in the manuscript. [Lean coverage](formal/closing/README.md)

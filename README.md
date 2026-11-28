@@ -1,6 +1,7 @@
 # Global mean-width minimization under linear symplectic maps
 
 [![Repository verification](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/verify.yml) · [![Replay verification](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/replay.yml) · [![PDF build](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/pdf.yml)
+[![Partial Lean verification](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/global-symplectic-mean-width/actions/workflows/lean.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24574098.svg)](https://doi.org/10.5281/zenodo.24574098)
 
 A compact convex body with nonempty interior that is invariant under the simultaneous quarter-turn J minimizes mean width over its linear symplectic orbit. Equality holds exactly for orthogonal symplectic maps. This proves Ahn and Kerman’s Conjecture 1.6 for toric bodies and gives global linear minimality for the Lagrangian bidisk.
@@ -24,3 +25,7 @@ Ahn and Kerman’s corrected v3 withdrew their earlier global toric proof in Rem
 [Mathematical audit](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md) · [Scope](CLAIM_SCOPE_AND_LIMITATIONS.md) · [AI disclosure](AI_DISCLOSURE.md) · [Status](STATUS.md)
 
 [Release v1.0.0](https://github.com/DannyExperiments/global-symplectic-mean-width/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24574098) · [Citation](CITATION.cff)
+
+## Partial Lean verification
+
+For a base measure positive on open sets, the integrated Jensen gap is strictly positive if a centered body supplies a positive-radius norm lower bound and the noise has positive first norm moment. The source states the integrability, continuity and pointwise Jensen hypotheses explicitly. The symplectic polar decomposition, Gaussian covariance identity, verification of these hypotheses for the support function and equality characterization are in the manuscript. [Formal statement and replay](formal/closing/README.md)
